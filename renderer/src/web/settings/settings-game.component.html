@@ -64,4 +64,11 @@
   </div>
 </div>
 
+@if (state.c().window.gameTitle?.toLowerCase()?.includes('[streaming]')) {
+  <p class="set-row">Steam Link: sem um Client.txt remoto sincronizado, o guia fica em modo manual. O HUD acompanha a janela de streaming; use as setas para avançar. Um registro local antigo não indica a área atual.</p>
+  @if (!state.c().log.file) {
+    <button class="btn small" (click)="pickLog()">Selecionar Client.txt sincronizado (opcional)</button>
+  }
+}
+
 <app-settings-pob />

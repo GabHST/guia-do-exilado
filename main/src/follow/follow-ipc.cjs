@@ -328,7 +328,13 @@ function stop() {
 function registerFollowIpc() {
   store.initFollowStore(path.join(app.getPath('userData'), 'follow'));
   pobDir = path.join(app.getPath('userData'), 'pob-builds');
-  setTimeout(() => void checkOnStart(), START_CHECK_DELAY_MS);
+  setTimeout(() => {
+    // The experimental cloud profile uses the author's guide, not a character snapshot.
+    // Never replace an existing build; on network failure the prefilled import field is available.
+    if (!activeId() && !store.listBuilds().length && !importing) {
+      void reply(() => importAndFollow('https://mobalytics.gg/poe-2/builds/animeprincess-stormweaver-sorc-league-starter', silentDeps()));
+    } else void checkOnStart();
+  }, START_CHECK_DELAY_MS);
   ipcMain.handle('follow:import', (e, input) =>
     fromMain(e) ? reply(() => importAndFollow(input)) : reply(() => fail('invalid')),
   );

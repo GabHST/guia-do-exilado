@@ -18,6 +18,7 @@ jobs:
       - run: npm run check:ipc
       - run: npm run check:i18n
       - run: npm run test:security
+      - run: node --test scripts/test-cloud-session.cjs
       - run: npm run test:guide
       - run: npm run test:timer-flow
       - run: npm run test:follow

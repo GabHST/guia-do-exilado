@@ -2,6 +2,8 @@
 // Reads only class/title of the foreground window (exe name as a last resort); no memory reads or injection.
 // Keys are sent only from ONE player action and only with PoE2 focused.
 
+const { STREAM_TITLE, isStreamTitle, isSteamLinkExe, isSteamLinkWindow } = require('./cloud-session.cjs');
+
 let api = null;
 
 function load() {
@@ -117,6 +119,8 @@ const NOT_GAME_CLASS = /^(CabinetWClass|ExploreWClass|Notepad|Notepad\+\+|#32770
 function matchGame(className, title) {
   const t = String(title || '');
   const isPoeClass = className === 'POEWindowClass';
+  // Streaming titles must be verified against the actual executable, below.
+  if (isStreamTitle(t)) return '';
   if (isPoeClass && /path of exile 2/i.test(t)) return 'classe+título';
   if (NOT_GAME_CLASS.test(String(className || ''))) return '';
   if (extraTitle && t.toLowerCase().includes(extraTitle) && !BROWSER_TITLE.test(t)) return 'título do jogador';
@@ -226,7 +230,30 @@ function foregroundGameElevated() {
 
 // PoE1 is excluded by the "Path of Exile" title or by the folder.
 // Other programs' processes are only looked at when no window has the game class (game with an unknown class).
+function streamWindow(a) {
+  if (!a.FindWindowW) return null;
+  const h = a.FindWindowW(null, STREAM_TITLE);
+  return h && isSteamLinkWindow(readWide(a.GetWindowTextW, h), exePathOf(a, h)) ? h : null;
+}
+
+function streamMatch(a, hwnd, title) {
+  if (isSteamLinkWindow(title, exePathOf(a, hwnd))) return true;
+  // Some fullscreen transitions expose an untitled window from the same process.
+  // Only accept it if the separately verified PoE2 streaming window belongs to that PID.
+  if (String(title || '').trim() || !isSteamLinkExe(exePathOf(a, hwnd))) return false;
+  const h = streamWindow(a);
+  if (!h) return false;
+  const current = [0], verified = [0];
+  a.GetWindowThreadProcessId(hwnd, current);
+  a.GetWindowThreadProcessId(h, verified);
+  return !!current[0] && current[0] === verified[0];
+}
+
 function matchByExe(a, hwnd, className, title) {
+  if (isStreamTitle(title) || !String(title || '').trim()) {
+    if (streamMatch(a, hwnd, title)) return 'Steam Link';
+    if (isStreamTitle(title)) return '';
+  }
   if (className !== 'POEWindowClass' && (BROWSER_TITLE.test(String(title)) || gameWindowExists() !== false)) return '';
   const full = exePathOf(a, hwnd);
   if (!full) return '';
@@ -241,7 +268,7 @@ function gameWindowExists() {
   const a = load();
   if (!a || !a.FindWindowW) return null;
   try {
-    return !!a.FindWindowW('POEWindowClass', null);
+    return !!(a.FindWindowW('POEWindowClass', null) || streamWindow(a));
   } catch {
     return null;
   }
@@ -271,7 +298,7 @@ function focusGameWindow() {
   const a = load();
   if (!a || !a.FindWindowW) return false;
   try {
-    const hwnd = a.FindWindowW('POEWindowClass', null);
+    const hwnd = (isStreamTitle(extraTitle) && streamWindow(a)) || a.FindWindowW('POEWindowClass', null) || streamWindow(a);
     return !!hwnd && !!a.SetForegroundWindow(hwnd);
   } catch {
     return false;
@@ -287,7 +314,7 @@ function gameClientRect() {
     const fgClass = fg ? readWide(a.GetClassNameW, fg) : '';
     const fgTitle = fg ? readWide(a.GetWindowTextW, fg) : '';
     const fgIsGame = !!fg && !!(matchGame(fgClass, fgTitle) || matchByExe(a, fg, fgClass, fgTitle));
-    const hwnd = fgIsGame ? fg : a.FindWindowW('POEWindowClass', null);
+    const hwnd = fgIsGame ? fg : ((isStreamTitle(extraTitle) && streamWindow(a)) || a.FindWindowW('POEWindowClass', null) || streamWindow(a));
     if (!hwnd || a.IsIconic(hwnd)) return null;
     const rect = {};
     if (!a.GetClientRect(hwnd, rect)) return null;

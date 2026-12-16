@@ -7,6 +7,7 @@ const { ipcMain, dialog } = require('electron');
 const { tr } = require('../app/lang.cjs');
 const { dlog } = require('../app/debug-log.cjs');
 const shared = require('../app/shared.cjs');
+const { isStreamTitle } = require('../app/cloud-session.cjs');
 const overlays = require('../windowing/overlays.cjs');
 const layoutWindow = require('../windowing/layout-window.cjs');
 
@@ -29,6 +30,7 @@ async function candidateLogs() {
 async function resolveLogFile() {
   const manual = shared.config?.log?.file;
   if (manual && (await fs.promises.access(manual).then(() => true, () => false))) return manual;
+  if (isStreamTitle(shared.config?.window?.gameTitle)) return null;
   const found = await candidateLogs();
   return found.length ? found[0].file : null;
 }
@@ -100,7 +102,7 @@ async function startWatcher() {
     dlog('log: falha ao iniciar', String(err?.message || err));
   }
   // Automatic mode: if another install's log becomes the most recent one, switch to it.
-  if (!shared.config?.log?.file) autoDetectTimer = setInterval(() => void autoDetect(), 15000);
+  if (!shared.config?.log?.file && !isStreamTitle(shared.config?.window?.gameTitle)) autoDetectTimer = setInterval(() => void autoDetect(), 15000);
 }
 
 function registerLogIpc() {

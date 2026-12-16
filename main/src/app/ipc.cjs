@@ -80,7 +80,7 @@ function registerAppIpc() {
     shared.config = next;
     shared.configStore.write(shared.config);
     if (prev?.ui?.lang !== shared.config?.ui?.lang) trayMenu.applyLang();
-    if (prev?.log?.file !== shared.config?.log?.file || prev?.log?.character !== shared.config?.log?.character) void logSession.startWatcher();
+    if (prev?.log?.file !== shared.config?.log?.file || prev?.log?.character !== shared.config?.log?.character || prev?.window?.gameTitle !== shared.config?.window?.gameTitle) void logSession.startWatcher();
     const switched = ['price', 'pob', 'layouts', 'gems', 'tree', 'stash', 'runes', 'follow'].some((k) => prev?.[k]?.enabled !== shared.config?.[k]?.enabled);
     if (switched || JSON.stringify(prev?.hotkeys) !== JSON.stringify(shared.config?.hotkeys) || prev?.itemInfo?.omnikey !== shared.config?.itemInfo?.omnikey) hotkeys.registerHotkeys();
     clipboardWatch.startClipboardWatch();

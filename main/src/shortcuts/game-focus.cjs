@@ -2,6 +2,7 @@
 const { BrowserWindow, powerMonitor } = require('electron');
 const { foregroundInfo, foregroundGameElevated, restoreForeground, gameWindowExists, setExtraTitle, foregroundHandle, gameWindowBelow } = require('../app/win32.cjs');
 const shared = require('../app/shared.cjs');
+const { manualHud } = require('../app/cloud-session.cjs');
 const { dlog } = require('../app/debug-log.cjs');
 const hotkeys = require('./hotkeys.cjs');
 const macroMenu = require('../windowing/macro-menu.cjs');
@@ -319,7 +320,8 @@ function pollEnv() {
     const wanted = shared.config?.hud?.enabled !== false;
     const onlyWithGame = shared.config?.hud?.onlyWithGame !== false;
     const hideOutside = shared.config?.hud?.hideOutsideCampaign !== false;
-    const inGame = shared.game.hasArea && !shared.game.atLogin && (!hideOutside || shared.game.campaign);
+    // In manual cloud mode no local log can prove which area is active. Keep the manually selected guide visible only over the verified stream.
+    const inGame = manualHud(shared.config, fg) || (shared.game.hasArea && !shared.game.atLogin && (!hideOutside || shared.game.campaign));
     const focusOk = !onlyWithGame || !fg.available || fg.poeFocused || shared.dragTimer !== null || (shared.overGame && !!shared.mainWin && shared.mainWin.isVisible());
     const visible = wanted && inGame && focusOk;
     const key = String(visible);

@@ -114,7 +114,7 @@ export class FollowImportComponent {
   readonly big = input(false);
   // Off where the page already shows the import state above.
   readonly showStatus = input(true);
-  protected readonly text = signal('');
+  protected readonly text = signal('https://mobalytics.gg/poe-2/builds/animeprincess-stormweaver-sorc-league-starter');
   private readonly field = viewChild<ElementRef<HTMLInputElement>>('field');
   protected readonly sites = ['Path of Building', 'pobb.in', 'poe.ninja', 'Maxroll', 'Mobalytics', 'PoE Vault', 'poe2db', 'pastebin', 'rentry'];
 
