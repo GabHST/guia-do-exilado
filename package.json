@@ -127,8 +127,8 @@
   "author": "Guia do Exilado",
   "main": "main/src/main.cjs",
   "build": {
-    "appId": "br.guiadoexilado.app",
-    "productName": "Guia do Exilado",
+    "appId": "br.guiadoexilado.atos56.experimental",
+    "productName": "Guia do Exilado Atos56 Experimental",
     "copyright": "MIT — Guia do Exilado.",
     "directories": {
       "output": "release",
@@ -174,11 +174,11 @@
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "perMachine": false,
-      "shortcutName": "Guia do Exilado",
-      "artifactName": "${productName}-${version}-instalador.${ext}"
+      "shortcutName": "Guia do Exilado Atos56 Experimental",
+      "artifactName": "Guia-do-Exilado-Atos56-EXPERIMENTAL-instalador.${ext}"
     },
     "portable": {
-      "artifactName": "${productName}-${version}-portatil.${ext}"
+      "artifactName": "Guia-do-Exilado-Atos56-EXPERIMENTAL-portatil.${ext}"
     },
     "compression": "maximum",
     "electronLanguages": [

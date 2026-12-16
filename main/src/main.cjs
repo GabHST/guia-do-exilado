@@ -72,6 +72,7 @@ if (app.isPackaged) security.stripTestEnv(process.env);
 
 // Development/tests: separate data folder (does not touch the real settings).
 if (process.env.GDE_USER_DATA) app.setPath('userData', process.env.GDE_USER_DATA);
+else if (app.isPackaged) app.setPath('userData', path.join(app.getPath('appData'), 'Guia-do-Exilado-Atos56-Experimental'));
 
 if (!app.requestSingleInstanceLock()) {
   app.quit();
