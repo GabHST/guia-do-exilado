@@ -9,6 +9,8 @@
 
 > Na primeira vez, o Windows pode avisar "aplicativo não reconhecido". Clique em **Mais informações → Executar assim mesmo**. Isso acontece porque o aplicativo ainda não tem certificado de assinatura.
 
+> **Fork experimental:** fiz ajustes pessoais na versão portátil para jogar em nuvem (Steam Link). Quem quiser aproveitar **somente os atos 5 e 6** pode usar a [branch de campanha isolada](https://github.com/GabHST/guia-do-exilado/tree/campaign/atos-5-6-only) e as [instruções de integração](https://github.com/GabHST/guia-do-exilado/blob/campaign/atos-5-6-only/docs/ATOS56-ONLY.md), sem copiar minhas personalizações. Créditos ao projeto original e aos PRs de EdevandoAlves. Não é uma versão oficial.
+
 ## Pra que serve?
 
 - **Campanha:** passo a passo dos atos que avança sozinho, com cronômetro, tempos por ato e bônus permanentes de cada área.
