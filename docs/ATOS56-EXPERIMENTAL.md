@@ -25,3 +25,8 @@ O executável portátil experimental usa pasta de configuração separada em %AP
 - PoE2 Forge (https://www.poe2forge.com/guides/path-of-exile-2-act-6-walkthrough/): relato de jogo menciona baús no início e fim do ato, concessão direta de pontos em Oriana e conversa final com Doryani. O relato diverge dos PRs quanto à forma de entrega de pontos e aos níveis dos sonhos. Mantidos os níveis 61 dos três sonhos segundo PoE2DB; instrução agora verifica os pontos e usa livro somente se recebido. Não se presume que o relato prove o funcionamento universal.
 - Reddit (https://www.reddit.com/r/PathOfExile2/comments/1ylxhea/finally_clearing_act_5_and_6_after_reading_about/): relatos de dificuldade variam por build; ataques físicos fortes de Oriana merecem atenção. Sem extrapolar experiência individual.
 - Nomes PT-BR de Asala, Doryani e Tavakai conferidos nas páginas das áreas do PoE2DB. Nenhuma alegação de teste no jogo.
+
+## Personalizações do portátil
+
+> **Fork experimental:** fiz ajustes pessoais na versão portátil para jogar em nuvem (Steam Link). Quem quiser aproveitar **somente os atos 5 e 6** pode usar a [branch de campanha isolada](https://github.com/GabHST/guia-do-exilado/tree/campaign/atos-5-6-only) e as [instruções de integração](https://github.com/GabHST/guia-do-exilado/blob/campaign/atos-5-6-only/docs/ATOS56-ONLY.md), sem copiar minhas personalizações. Créditos ao projeto original e aos PRs de EdevandoAlves. Não é uma versão oficial.
+
