@@ -341,7 +341,7 @@
   "a5-07": {
     "title": "Cross The Hallowed Tombs to Gardens of Cecilia",
     "notes": [
-      "PERMANENT BONUS: before leaving the area, enter Blighted Crypt and use the Gemcrust Skull for +40 Spirit."
+      "PERMANENT BONUS: in Blighted Crypt, summon and talk to Elwynian. Defeat the waves and Blighted Revulsion, then use the Gemcrust Skull (+40 Spirit). Speak to Elwynian afterward to complete the quest."
     ]
   },
   "a5-08": {
@@ -381,7 +381,7 @@
   "a6-01": {
     "title": "Speak to the Hooded One in All That Remains and enter Corrupted Expanse",
     "notes": [
-      "In town: check resistances, equipment and passive points before leaving."
+      "Open Lumerius' loot chest, check resistances, equipment and passive points before leaving."
     ]
   },
   "a6-02": {
@@ -391,27 +391,40 @@
     ]
   },
   "a6-03": {
-    "title": "Defeat Asala, the Divine Sekhema and open the cocoon"
+    "title": "Defeat Asala, the Divine Sekhema; open the cocoon and speak to Asala",
+    "notes": [
+      "While exploring the dream, speak to the Hooded One and follow the rescue objectives. Prioritize Cold Resistance.",
+      "After speaking to the freed character, return to Corrupted Expanse."
+    ]
   },
   "a6-04": {
     "title": "Enter Doryani's Dream from Corrupted Expanse"
   },
   "a6-05": {
-    "title": "Defeat Doryani, the Prodigium and open the cocoon"
+    "title": "Defeat Doryani, the Prodigium; open the cocoon and speak to Doryani",
+    "notes": [
+      "While exploring the dream, speak to the Hooded One and follow the rescue objectives. Prioritize Lightning and Fire Resistance.",
+      "After speaking to the freed character, return to Corrupted Expanse."
+    ]
   },
   "a6-06": {
     "title": "Enter Tavakai's Dream from Corrupted Expanse"
   },
   "a6-07": {
-    "title": "Defeat Tavakai, the Ngakuramakoi and open the cocoon"
+    "title": "Defeat Tavakai, the Ngakuramakoi; open the cocoon and speak to Tavakai",
+    "notes": [
+      "While exploring the dream, speak to the Hooded One and follow the rescue objectives. Avoid heavy physical slams and dangerous ground.",
+      "After speaking to the freed character, return to Corrupted Expanse."
+    ]
   },
   "a6-08": {
     "title": "After freeing all three characters, speak to the Hooded One and enter Oriana's Dream"
   },
   "a6-09": {
-    "title": "Defeat Oriana, the Fractured and head to Domain of the Beast",
+    "title": "Speak to Oriana, listen to her, defeat Oriana, the Fractured and head to Domain of the Beast",
     "notes": [
-      "Wait for the Book of Specialisation to drop after the fight and use it before leaving."
+      "PERMANENT BONUS: confirm the +2 Weapon Set points after victory. If a Book of Specialisation is awarded, use it. Check the reward before leaving.",
+      "Watch for physical hits; dodge telegraphed attacks."
     ]
   },
   "a6-10": {
@@ -423,8 +436,8 @@
   "a6-11": {
     "title": "Defeat the Beast, speak to Doryani and travel to Ziggurat Refuge",
     "notes": [
-      "After the fight, follow The Edge of Oblivion dialogue and objectives. Check for the final Book of Specialisation and use it before maps.",
-      "Check both Act 6 permanent rewards in the rewards list; entering the town completes automatic tracking."
+      "Watch the Hooded One scene, open the Beast's loot chest and speak to Doryani. Travel to Ziggurat Refuge and speak to him again.",
+      "Check the final +2 Weapon Set points reward. If awarded a Book of Specialisation, use it. Verify both Act 6 bonuses before maps; tracking ends on entering town."
     ]
   }
 }

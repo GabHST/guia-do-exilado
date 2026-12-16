@@ -1084,7 +1084,7 @@
             }
           ],
           "notes": [
-            "BÔNUS PERMANENTE: antes de sair da área, entre em Blighted Crypt e use o Gemcrust Skull para ganhar +40 de Espírito."
+            "BÔNUS PERMANENTE: na Cripta Infestada, convoque Elwynian e fale com ele. Elimine as ondas de monstros, derrote Blighted Revulsion e use o Gemcrust Skull (+40 de Espírito). Depois fale com Elwynian para concluir a missão."
           ]
         },
         {
@@ -1193,7 +1193,7 @@
           "title": "Fale com o Encapuzado em Tudo o que Resta e siga para Extensão Corrompida",
           "target": "g6_1",
           "notes": [
-            "Na cidade: confira resistências, equipamentos e pontos passivos antes de sair."
+            "Abra o baú de espólios de Lumerius, confira resistências, equipamentos e pontos passivos antes de sair."
           ]
         },
         {
@@ -1210,8 +1210,12 @@
           "id": "a6-03",
           "area": "g6_2",
           "kind": "boss",
-          "title": "Derrote Asala, the Divine Sekhema e abra o casulo",
-          "target": "g6_1"
+          "title": "Derrote Asala, a Sekhema Divina; abra o casulo e fale com Asala",
+          "target": "g6_1",
+          "notes": [
+            "Ao explorar o sonho, fale com o Encapuzado e siga os objetivos de libertação. Priorize resistência a Gelo.",
+            "Depois do diálogo com o personagem libertado, retorne à Extensão Corrompida."
+          ]
         },
         {
           "id": "a6-04",
@@ -1224,13 +1228,17 @@
           "id": "a6-05",
           "area": "g6_3",
           "kind": "boss",
-          "title": "Derrote Doryani, the Prodigium e abra o casulo",
+          "title": "Derrote Doryani, o Prodígio; abra o casulo e fale com Doryani",
           "target": "g6_1",
           "optionals": [
             {
               "text": "Discarded Prototype (monstro raro opcional)",
               "en": "Discarded Prototype (optional rare monster)"
             }
+          ],
+          "notes": [
+            "Ao explorar o sonho, fale com o Encapuzado e siga os objetivos de libertação. Priorize resistências a Raio e Fogo.",
+            "Depois do diálogo com o personagem libertado, retorne à Extensão Corrompida."
           ]
         },
         {
@@ -1244,8 +1252,12 @@
           "id": "a6-07",
           "area": "g6_4",
           "kind": "boss",
-          "title": "Derrote Tavakai, the Ngakuramakoi e abra o casulo",
-          "target": "g6_1"
+          "title": "Derrote Tavakai, o Ngakuramakoi; abra o casulo e fale com Tavakai",
+          "target": "g6_1",
+          "notes": [
+            "Ao explorar o sonho, fale com o Encapuzado e siga os objetivos de libertação. Afaste-se dos golpes físicos pesados e do chão perigoso.",
+            "Depois do diálogo com o personagem libertado, retorne à Extensão Corrompida."
+          ]
         },
         {
           "id": "a6-08",
@@ -1258,10 +1270,11 @@
           "id": "a6-09",
           "area": "g6_5",
           "kind": "boss",
-          "title": "Derrote Oriana, the Fractured e siga para Domain of the Beast",
+          "title": "Fale com Oriana, escute-a, derrote Oriana, a Fragmentada e siga ao Domínio da Besta",
           "target": "g6_6_1",
           "notes": [
-            "Aguarde o Book of Specialisation cair após a luta e use-o antes de sair."
+            "BÔNUS PERMANENTE: confira os +2 pontos do conjunto de armas após a vitória. Se receber um Book of Specialisation, use-o. Não saia sem conferir a recompensa.",
+            "Atenção aos golpes físicos; priorize esquivar dos ataques marcados."
           ],
           "rewards": [
             {
@@ -1288,8 +1301,8 @@
           "title": "Derrote a Besta, fale com Doryani e viaje ao Refúgio Zigurate",
           "target": "g_endgame_town",
           "notes": [
-            "Após a luta, siga os diálogos e objetivos da missão À Beira do Esquecimento. Confira o último Book of Specialisation e use-o antes dos mapas.",
-            "Confira os dois bônus permanentes do Ato 6 na lista de recompensas; a chegada à cidade encerra o rastreamento automático."
+            "Observe a cena do Encapuzado, abra o baú da Besta e fale com Doryani. Viaje para o Refúgio Zigurate e fale com ele novamente.",
+            "Confira a recompensa final de +2 pontos do conjunto de armas. Se receber o Book of Specialisation, use-o. Confirme os dois bônus do Ato 6 antes dos mapas; o rastreador encerra ao chegar à cidade."
           ],
           "rewards": [
             {

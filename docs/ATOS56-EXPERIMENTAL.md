@@ -17,3 +17,11 @@ Validação estrutural: 108 passos únicos, 101 áreas únicas, 30 bônus e trad
 ## Uso
 
 O executável portátil experimental usa pasta de configuração separada em %APPDATA%\Guia-do-Exilado-Atos56-Experimental. Não substitua a versão oficial. O primeiro uso requer configurar o log e selecionar o ato/etapa atual. Baixe o artefato da workflow Build experimental Atos 5-6 apenas depois de passar. Atualizações oficiais podem ser oferecidas pelo atualizador original; não instale por cima da experimental. O instalador não é necessário.
+
+## Revisão adicional — 16/12/2026
+
+- PoE2DB, Saving the Sekhema (https://poe2db.tw/pt/Saving_the_Sekhema) e missão principal (https://poe2db.tw/pt/The_Edge_of_Oblivion): explicitar diálogos antes e depois dos combates, libertação e retorno ao centro.
+- PoE2DB, The Blighted (https://poe2db.tw/us/The_Blighted): explicitar ondas, chefe, uso do crânio e entrega da missão.
+- PoE2 Forge (https://www.poe2forge.com/guides/path-of-exile-2-act-6-walkthrough/): relato de jogo menciona baús no início e fim do ato, concessão direta de pontos em Oriana e conversa final com Doryani. O relato diverge dos PRs quanto à forma de entrega de pontos e aos níveis dos sonhos. Mantidos os níveis 61 dos três sonhos segundo PoE2DB; instrução agora verifica os pontos e usa livro somente se recebido. Não se presume que o relato prove o funcionamento universal.
+- Reddit (https://www.reddit.com/r/PathOfExile2/comments/1ylxhea/finally_clearing_act_5_and_6_after_reading_about/): relatos de dificuldade variam por build; ataques físicos fortes de Oriana merecem atenção. Sem extrapolar experiência individual.
+- Nomes PT-BR de Asala, Doryani e Tavakai conferidos nas páginas das áreas do PoE2DB. Nenhuma alegação de teste no jogo.

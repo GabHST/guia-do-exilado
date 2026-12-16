@@ -382,7 +382,7 @@
     {
       "act": 5,
       "cat": "passive",
-      "title": "+2 pontos passivos",
+      "title": "+2 pontos do conjunto de armas",
       "where": "The Grand Arena",
       "area": "g5_6",
       "how": "Convoque Cedrus na Esplanada dos Mecenas e fale com ele. Na Grande Arena, derrote Thrax e recolha Veronica. Volte ao Refúgio, fale com Cedrus ou Elwynian e use o Book of Specialisation.",
@@ -400,7 +400,7 @@
       "title": "+40 de Espírito",
       "where": "Blighted Crypt",
       "area": "g5_8_2",
-      "how": "Entre na área opcional saindo de The Hallowed Tombs, destrua o Heart of the Blight na quest The Blighted e use o Gemcrust Skull.",
+      "how": "Entre na Cripta Infestada a partir das Tumbas Santificadas. Convoque Elwynian, derrote as ondas e Blighted Revulsion, use o Gemcrust Skull e fale novamente com Elwynian.",
       "items": [
         {
           "item": "Gemcrust Skull",
@@ -412,7 +412,7 @@
     {
       "act": 5,
       "cat": "passive",
-      "title": "+2 pontos passivos",
+      "title": "+2 pontos do conjunto de armas",
       "where": "Den of Pleasure",
       "area": "g5_4",
       "how": "Entre na área opcional entre Fallen Estates e The Undercroft, derrote Armando, the Showman na quest Pleasure and Pain e use o Book of Specialisation.",
@@ -427,10 +427,10 @@
     {
       "act": 6,
       "cat": "passive",
-      "title": "+2 pontos passivos",
+      "title": "+2 pontos do conjunto de armas",
       "where": "Oriana's Dream",
       "area": "g6_5",
-      "how": "Após concluir os três sonhos em Corrupted Expanse, entre em Oriana's Dream, derrote Oriana, the Fractured e use o Book of Specialisation (aguarde o drop antes de sair).",
+      "how": "Derrote Oriana, a Fragmentada e confira o recebimento dos pontos. Use o Book of Specialisation se for recebido.",
       "items": [
         {
           "item": "Book of Specialisation",
@@ -442,10 +442,10 @@
     {
       "act": 6,
       "cat": "passive",
-      "title": "+2 pontos passivos",
+      "title": "+2 pontos do conjunto de armas",
       "where": "Ziggurat Refuge",
       "area": "g_endgame_town",
-      "how": "Após derrotar The Beast em Nexus of Nightmare, viaje para Ziggurat Refuge, fale com Doryani e use o Book of Specialisation final.",
+      "how": "Derrote a Besta, observe o Encapuzado, fale com Doryani, viaje ao Refúgio Zigurate e fale com Doryani novamente. Confira os pontos e use o livro se recebido.",
       "items": [
         {
           "item": "Book of Specialisation",
